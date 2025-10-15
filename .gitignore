@@ -1,0 +1,33 @@
+Application Data/
+Cookies/
+Documents/
+Local Settings/
+My Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+OneDrive/
+Desktop/
+Downloads/
+Favorites/
+Links/
+Music/
+Saved Games/
+Searches/
+Videos/
+__pycache__/
+*.py[cod]
+*.pyo
+*.env
+*.venv
+.vscode/
+ntuser.dat
+ntuser.ini
+ntuser.dat.LOG1
+ntuser.dat.LOG2
+.cursor/
+.keras/
+.matplotlib/
