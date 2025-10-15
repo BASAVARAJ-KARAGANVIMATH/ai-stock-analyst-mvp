@@ -1,33 +1,39 @@
-Application Data/
-Cookies/
-Documents/
-Local Settings/
-My Documents/
-NetHood/
-PrintHood/
-Recent/
-SendTo/
-Start Menu/
-Templates/
-OneDrive/
-Desktop/
-Downloads/
-Favorites/
-Links/
-Music/
-Saved Games/
-Searches/
-Videos/
+# Ignore Python cache
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
+*.pyd
+*.Python
+env/
+venv/
+ENV/
 *.env
-*.venv
+
+# Ignore Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# IDE / Editor
 .vscode/
-ntuser.dat
-ntuser.ini
-ntuser.dat.LOG1
-ntuser.dat.LOG2
-.cursor/
-.keras/
-.matplotlib/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS / System
+.DS_Store
+Thumbs.db
+
+# Models / Data (optional)
+# models/
+# data/
+
+# Logs
+*.log
+
+# Others
+*.bak
+*.tmp
